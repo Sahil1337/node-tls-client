@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://sahil1337.github.io/node-tls-client/
+    about: Guides and the full API reference.
+  - name: Security vulnerability
+    url: https://github.com/Sahil1337/node-tls-client/security/advisories/new
+    about: Report security problems privately, not as a public issue.
